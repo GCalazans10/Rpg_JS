@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colegial High Tech - RPG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Cabeçalho do Jogo -->
+        <header>
+            <h1>🏫 COLEGIAL HIGH TECH 🏫</h1>
+            <div id="status-bar">
+                <span>🎒 Inventário: <strong id="inventario-txt">Vazio</strong></span>
+            </div>
+        </header>
+
+        <!-- Área de Ilustração (Gerada via CSS/Emoji Art) -->
+        <div class="scene-container">
+            <div id="illustration" class="pixel-art">🖥️</div>
+        </div>
+
+        <!-- Tela de Texto (Terminal) -->
+        <div class="terminal-box">
+            <div id="text-display"></div>
+        </div>
+
+        <!-- Botões de Escolha -->
+        <div id="choices-container" class="choices-grid">
+            <!-- Os botões serão injetados dinamicamente via JavaScript -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
